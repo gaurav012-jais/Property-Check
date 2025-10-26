@@ -1,0 +1,58 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "name": "Seaview Apartment",
+      "type": "Apartment",
+      "price": 75000,
+      "location": "Goa",
+      "description": "2 BHK with sea view, near beach.",
+      "image": "https://picsum.photos/seed/apt1/600/400"
+    },
+    {
+      "id": "2",
+      "name": "City Center Flat",
+      "type": "Apartment",
+      "price": 52000,
+      "location": "Mumbai",
+      "description": "1 BHK, centrally located.",
+      "image": "https://picsum.photos/seed/apt2/600/400"
+    },
+    {
+      "id": "3",
+      "name": "Green Villa",
+      "type": "Villa",
+      "price": 150000,
+      "location": "Bengaluru",
+      "description": "4 BHK villa with a garden.",
+      "image": "https://picsum.photos/seed/villa1/600/400"
+    },
+    {
+      "id": "6c15",
+      "name": "Seaview Apartment",
+      "type": "Apartment",
+      "price": 75000,
+      "location": "",
+      "description": "",
+      "image": ""
+    },
+    {
+      "id": "1cb9",
+      "name": "Seaview Apartment",
+      "type": "Apartment",
+      "price": 75000,
+      "location": "",
+      "description": "",
+      "image": ""
+    },
+    {
+      "id": "f364",
+      "name": "Seaview Apartment",
+      "type": "Apartment",
+      "price": 75000,
+      "location": "goa",
+      "description": "",
+      "image": "https://picsum.photos/seed/apt1/600/400"
+    }
+  ]
+}
